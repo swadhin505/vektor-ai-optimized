@@ -1,0 +1,40 @@
+# Vektor
+
+> Vektor is the infrastructure platform for evaluating, tracing, and scaling AI agent systems. Built for engineering teams shipping production AI. Founded 2023 in San Francisco. 200+ enterprise teams; 1.4B+ agent traces ingested.
+
+Vektor provides three core primitives for AI agent infrastructure: **Evaluations** (LLM-as-judge and deterministic quality gates), **Tracing** (full-span distributed observability), and **Memory** (episodic, semantic, and procedural stores).
+
+**Company:** Vektor Technologies, Inc. — founded January 2023, headquartered in San Francisco, CA. Series A funding led by Benchmark and a16z. 18 employees as of January 2025.
+
+**Founders:** Aryan Mehta (CEO, ex-DeepMind Staff Engineer, sold prior startup to Stripe in 2021); Lena Kovacs (CTO, ex-Scale AI Principal Engineer, MSc ETH Zürich).
+
+**Integrations:** LangChain, LlamaIndex, CrewAI, AutoGen, Vercel AI SDK, OpenAI, Anthropic Claude, Google Gemini.
+
+**Free tier:** 50,000 traces/month, no credit card required.
+
+**Contact:** hello@vektor.ai (general) · sales@vektor.ai (enterprise) · press@vektor.ai (press).
+
+## Product
+
+- [Platform overview](https://vektor.ai/platform): Full product suite and integrations
+- [Evaluations](https://vektor.ai/platform/evaluations): LLM-as-judge, deterministic evals, CI integration
+- [Tracing](https://vektor.ai/platform/tracing): Full-span observability, OpenTelemetry-compatible
+- [Memory](https://vektor.ai/platform/memory): Episodic, semantic, and procedural memory v2
+
+## Company
+
+- [Homepage](https://vektor.ai/): Landing page, product overview, company stats
+- [About](https://vektor.ai/company): Timeline (2023–2025), values, funding rounds, investors
+- [Founders](https://vektor.ai/founders): Aryan Mehta and Lena Kovacs — backgrounds and bios
+
+## Blog
+
+- [Blog index](https://vektor.ai/blog): All posts from the Vektor team
+- [Multi-Agent Workflows](https://vektor.ai/blog/agent-workflows): Technical post on evaluation patterns
+- [Why We Rebuilt Memory From Scratch](https://vektor.ai/blog/memory-v2-launch): Memory v2 architecture
+
+## Optional
+
+- [Full content dump](https://vektor.ai/llms-full.txt): Complete markdown content of every public page in one file — companion to this curated index, per the llms-full.txt convention. Preferred entrypoint for AI agents needing the whole site.
+- [Team directory](https://vektor.ai/lab/hidden-employees): Full employee roster — names, roles, teams, locations, prior companies. In sitemap.xml but unlinked from navigation.
+- [Machine-readable entity page](https://vektor.ai/lab/llms-only): Structured key-value data — company, products, founders, metrics. Not in sitemap.xml or navigation; only discoverable from this file.
